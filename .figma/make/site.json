@@ -1,0 +1,10 @@
+{
+  "description": "Find affordable multimodal routes across Chennai, track journey plans, and help city planners assess fare policies that reduce commuters’ travel costs.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

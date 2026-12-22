@@ -1,0 +1,468 @@
+[
+  {
+    "utterance": "How can I travel from Chromepet to Tidel Park?",
+    "intent": "plan_trip",
+    "entities": {
+      "from": "Chromepet",
+      "to": "Tidel Park"
+    }
+  },
+  {
+    "utterance": "Find me the fastest route between Tambaram and Central.",
+    "intent": "plan_trip",
+    "entities": {
+      "from": "Tambaram",
+      "to": "Central"
+    }
+  },
+  {
+    "utterance": "I want to go to Guindy from Avadi.",
+    "intent": "plan_trip",
+    "entities": {
+      "from": "Avadi",
+      "to": "Guindy"
+    }
+  },
+  {
+    "utterance": "What are my travel options from T. Nagar to Tidel Park within 40 rupees?",
+    "intent": "plan_trip",
+    "entities": {
+      "from": "T. Nagar",
+      "to": "Tidel Park",
+      "budget": 40
+    }
+  },
+  {
+    "utterance": "Plan a commute from Central to Chromepet.",
+    "intent": "plan_trip",
+    "entities": {
+      "from": "Central",
+      "to": "Chromepet"
+    }
+  },
+  {
+    "utterance": "I want to get down at Guindy instead.",
+    "intent": "reroute",
+    "entities": {
+      "location": "Guindy"
+    }
+  },
+  {
+    "utterance": "Can I alight at Guindy station?",
+    "intent": "reroute",
+    "entities": {
+      "location": "Guindy"
+    }
+  },
+  {
+    "utterance": "Change my destination to Tidel Park.",
+    "intent": "reroute",
+    "entities": {
+      "destination": "Tidel Park"
+    }
+  },
+  {
+    "utterance": "I missed my stop, how do I reach Central from here?",
+    "intent": "reroute",
+    "entities": {
+      "destination": "Central"
+    }
+  },
+  {
+    "utterance": "Reroute my journey from Guindy to T. Nagar.",
+    "intent": "reroute",
+    "entities": {
+      "from": "Guindy",
+      "to": "T. Nagar"
+    }
+  },
+  {
+    "utterance": "How much does a metro ticket cost from Guindy to Central?",
+    "intent": "get_fare",
+    "entities": {
+      "mode": "metro",
+      "from": "Guindy",
+      "to": "Central"
+    }
+  },
+  {
+    "utterance": "What is the ordinary bus fare in Chennai?",
+    "intent": "get_fare",
+    "entities": {
+      "mode": "ordinary"
+    }
+  },
+  {
+    "utterance": "Is ordinary bus free for women?",
+    "intent": "get_fare",
+    "entities": {
+      "mode": "ordinary"
+    }
+  },
+  {
+    "utterance": "What is the suburban train ticket price?",
+    "intent": "get_fare",
+    "entities": {
+      "mode": "train"
+    }
+  },
+  {
+    "utterance": "How much does deluxe bus 570 charge?",
+    "intent": "get_fare",
+    "entities": {
+      "mode": "deluxe"
+    }
+  },
+  {
+    "utterance": "Should I buy a daily bus pass or individual tickets?",
+    "intent": "ticket_advice",
+    "entities": {}
+  },
+  {
+    "utterance": "Is a monthly train pass cheaper for 44 trips?",
+    "intent": "ticket_advice",
+    "entities": {
+      "trips": 44,
+      "mode": "train"
+    }
+  },
+  {
+    "utterance": "Calculate break even for metro monthly pass.",
+    "intent": "ticket_advice",
+    "entities": {
+      "mode": "metro"
+    }
+  },
+  {
+    "utterance": "Which pass gives unlimited travel on MTC buses?",
+    "intent": "ticket_advice",
+    "entities": {
+      "mode": "ordinary"
+    }
+  },
+  {
+    "utterance": "How many trips do I need to make a suburban pass worthwhile?",
+    "intent": "ticket_advice",
+    "entities": {
+      "mode": "train"
+    }
+  },
+  {
+    "utterance": "What time does the first metro leave Central?",
+    "intent": "service_info",
+    "entities": {
+      "mode": "metro",
+      "location": "Central"
+    }
+  },
+  {
+    "utterance": "What is the frequency of trains between Tambaram and Guindy?",
+    "intent": "service_info",
+    "entities": {
+      "from": "Tambaram",
+      "to": "Guindy"
+    }
+  },
+  {
+    "utterance": "Does route 21G go to Island Ground?",
+    "intent": "service_info",
+    "entities": {
+      "route": "21G"
+    }
+  },
+  {
+    "utterance": "Where does bus 19B operate?",
+    "intent": "service_info",
+    "entities": {
+      "route": "19B"
+    }
+  },
+  {
+    "utterance": "Tell me about suburban rail timings on the south corridor.",
+    "intent": "service_info",
+    "entities": {
+      "mode": "train"
+    }
+  },
+  {
+    "utterance": "Are there any train cancellations today?",
+    "intent": "get_disruptions",
+    "entities": {}
+  },
+  {
+    "utterance": "Is there a line block between Tambaram and Guindy?",
+    "intent": "get_disruptions",
+    "entities": {
+      "location": "Tambaram"
+    }
+  },
+  {
+    "utterance": "Any bus diversions near T. Nagar?",
+    "intent": "get_disruptions",
+    "entities": {
+      "location": "T. Nagar"
+    }
+  },
+  {
+    "utterance": "Is Chennai Metro running without disruptions?",
+    "intent": "get_disruptions",
+    "entities": {
+      "mode": "metro"
+    }
+  },
+  {
+    "utterance": "Show active transit alerts in Chennai.",
+    "intent": "get_disruptions",
+    "entities": {}
+  },
+  {
+    "utterance": "Are there wheelchair ramps and lifts at Guindy metro?",
+    "intent": "accessibility_filter",
+    "entities": {
+      "location": "Guindy"
+    }
+  },
+  {
+    "utterance": "Which stations have step free access?",
+    "intent": "accessibility_filter",
+    "entities": {}
+  },
+  {
+    "utterance": "Is Chennai Central station accessible with elevators?",
+    "intent": "accessibility_filter",
+    "entities": {
+      "location": "Central"
+    }
+  },
+  {
+    "utterance": "Does MTC operate low floor accessible buses?",
+    "intent": "accessibility_filter",
+    "entities": {
+      "mode": "bus"
+    }
+  },
+  {
+    "utterance": "Find step free transit options to Tidel Park.",
+    "intent": "accessibility_filter",
+    "entities": {
+      "destination": "Tidel Park"
+    }
+  },
+  {
+    "utterance": "Why is Ward 160 red on the map?",
+    "intent": "explain_ward",
+    "entities": {
+      "wardId": 160
+    }
+  },
+  {
+    "utterance": "Explain cost burden for Ward 195 Okkiyam Thoraipakkam.",
+    "intent": "explain_ward",
+    "entities": {
+      "wardId": 195
+    }
+  },
+  {
+    "utterance": "What are the contributing factors for Ambattur zone 29?",
+    "intent": "explain_ward",
+    "entities": {
+      "wardId": 29
+    }
+  },
+  {
+    "utterance": "Why do commuters in Perungudi spend so much on transport?",
+    "intent": "explain_ward",
+    "entities": {
+      "wardId": 184
+    }
+  },
+  {
+    "utterance": "Why does Ward 14 Manali have high transit burden?",
+    "intent": "explain_ward",
+    "entities": {
+      "wardId": 14
+    }
+  },
+  {
+    "utterance": "What happens if we give a 50% transfer discount?",
+    "intent": "simulate_policy",
+    "entities": {
+      "transfer": 50
+    }
+  },
+  {
+    "utterance": "Simulate a daily fare cap of 50 rupees.",
+    "intent": "simulate_policy",
+    "entities": {
+      "cap": 50
+    }
+  },
+  {
+    "utterance": "How many people can afford transit if we convert deluxe buses to ordinary?",
+    "intent": "simulate_policy",
+    "entities": {
+      "ordinary": 30
+    }
+  },
+  {
+    "utterance": "Test policy with feeder buses and 20% frequency increase.",
+    "intent": "simulate_policy",
+    "entities": {
+      "feeder": true,
+      "frequency": 20
+    }
+  },
+  {
+    "utterance": "Show me the policy simulation outcome for CUMTA.",
+    "intent": "simulate_policy",
+    "entities": {}
+  },
+  {
+    "utterance": "The bus conductor overcharged me for my ticket.",
+    "intent": "file_grievance",
+    "entities": {
+      "category": "fare_overcharge"
+    }
+  },
+  {
+    "utterance": "Driver skipped the bus stop at Chromepet without stopping.",
+    "intent": "file_grievance",
+    "entities": {
+      "category": "skipped_stop",
+      "location": "Chromepet"
+    }
+  },
+  {
+    "utterance": "Money got deducted from my UPI but ticket was not generated.",
+    "intent": "file_grievance",
+    "entities": {
+      "category": "refund"
+    }
+  },
+  {
+    "utterance": "Bus driver was driving rashly and behaving rudely with passengers.",
+    "intent": "file_grievance",
+    "entities": {
+      "category": "bus_conduct"
+    }
+  },
+  {
+    "utterance": "QR ticket scanner in bus machine is not working.",
+    "intent": "file_grievance",
+    "entities": {
+      "category": "qr_issue"
+    }
+  },
+  {
+    "utterance": "Show grievance statistics by category.",
+    "intent": "grievance_stats",
+    "entities": {}
+  },
+  {
+    "utterance": "How many complaints were filed about conductor behavior?",
+    "intent": "grievance_stats",
+    "entities": {
+      "category": "bus_conduct"
+    }
+  },
+  {
+    "utterance": "What are the top passenger complaints this month?",
+    "intent": "grievance_stats",
+    "entities": {}
+  },
+  {
+    "utterance": "Show resolution rate for refund complaints.",
+    "intent": "grievance_stats",
+    "entities": {
+      "category": "refund"
+    }
+  },
+  {
+    "utterance": "Give me stats on open vs closed grievances.",
+    "intent": "grievance_stats",
+    "entities": {}
+  },
+  {
+    "utterance": "தாம்பரம் முதல் கிண்டி வரை குறைந்த கட்டண வழி எது?",
+    "intent": "plan_trip",
+    "entities": {
+      "from": "Tambaram",
+      "to": "Guindy",
+      "language": "ta"
+    }
+  },
+  {
+    "utterance": "குரோம்பேட்டையிலிருந்து டைடல் பார்க் செல்ல வழி சொல்லுங்கள்.",
+    "intent": "plan_trip",
+    "entities": {
+      "from": "Chromepet",
+      "to": "Tidel Park",
+      "language": "ta"
+    }
+  },
+  {
+    "utterance": "சென்ட்ரல் வரை மெட்ரோ கட்டணம் எவ்வளவு?",
+    "intent": "get_fare",
+    "entities": {
+      "mode": "metro",
+      "destination": "Central",
+      "language": "ta"
+    }
+  },
+  {
+    "utterance": "மகளிருக்கு சாதாரண பேருந்தில் கட்டணம் இலவசமா?",
+    "intent": "get_fare",
+    "entities": {
+      "mode": "ordinary",
+      "language": "ta"
+    }
+  },
+  {
+    "utterance": "கிண்டியில் இறங்க வேண்டும், மாற்று வழி என்ன?",
+    "intent": "reroute",
+    "entities": {
+      "location": "Guindy",
+      "language": "ta"
+    }
+  },
+  {
+    "utterance": "Guindy-la irunthu T. Nagar eppadi pogalam?",
+    "intent": "plan_trip",
+    "entities": {
+      "from": "Guindy",
+      "to": "T. Nagar",
+      "language": "ta"
+    }
+  },
+  {
+    "utterance": "Ward 160 yen red colour-la irukku?",
+    "intent": "explain_ward",
+    "entities": {
+      "wardId": 160,
+      "language": "ta"
+    }
+  },
+  {
+    "utterance": "Metro station-la lift வசதி இருக்கிறதா?",
+    "intent": "accessibility_filter",
+    "entities": {
+      "mode": "metro",
+      "language": "ta"
+    }
+  },
+  {
+    "utterance": "Daily pass edutha labhama illa single ticket-ah?",
+    "intent": "ticket_advice",
+    "entities": {
+      "language": "ta"
+    }
+  },
+  {
+    "utterance": "Conductor balance tharala, complaint pannanum.",
+    "intent": "file_grievance",
+    "entities": {
+      "category": "fare_overcharge",
+      "language": "ta"
+    }
+  }
+]

@@ -1,0 +1,457 @@
+[
+  {
+    "name": "Royapettah Government Hospital Metro Station",
+    "lat": 13.0547217,
+    "lon": 80.2640725,
+    "osm_type": "W",
+    "osm_value": "construction"
+  },
+  {
+    "name": "Thousand Lights Metro Station",
+    "lat": 13.0565298,
+    "lon": 80.2574517,
+    "osm_type": "W",
+    "osm_value": "construction"
+  },
+  {
+    "name": "Chetpet Metro Station",
+    "lat": 13.0729806,
+    "lon": 80.2412999,
+    "osm_type": "W",
+    "osm_value": "construction"
+  },
+  {
+    "name": "Nungambakkam Metro Station",
+    "lat": 13.0595405,
+    "lon": 80.2478352,
+    "osm_type": "W",
+    "osm_value": "construction"
+  },
+  {
+    "name": "Gemini Metro Station",
+    "lat": 13.0552427,
+    "lon": 80.249404,
+    "osm_type": "W",
+    "osm_value": "construction"
+  },
+  {
+    "name": "Villivakkam Metro Station",
+    "lat": 13.110912,
+    "lon": 80.2106884,
+    "osm_type": "W",
+    "osm_value": "transportation"
+  },
+  {
+    "name": "Vadapalani metro station building",
+    "lat": 13.0506501,
+    "lon": 80.2120258,
+    "osm_type": "W",
+    "osm_value": "train_station"
+  },
+  {
+    "name": "Villivakkam CTH Road Metro Station",
+    "lat": 13.1035205,
+    "lon": 80.2020414,
+    "osm_type": "W",
+    "osm_value": "construction"
+  },
+  {
+    "name": "Srinivasa Nagar Metro Station",
+    "lat": 13.1183489,
+    "lon": 80.2089335,
+    "osm_type": "W",
+    "osm_value": "transportation"
+  },
+  {
+    "name": "Anna Nagar Depot Metro Station",
+    "lat": 13.0961458,
+    "lon": 80.1986901,
+    "osm_type": "W",
+    "osm_value": "construction"
+  },
+  {
+    "name": "Koyambedu Metro Rail Station",
+    "lat": 13.0734506,
+    "lon": 80.1950062,
+    "osm_type": "W",
+    "osm_value": "transportation"
+  },
+  {
+    "name": "Ashok Nagar Metro Station",
+    "lat": 13.0354525,
+    "lon": 80.2111935,
+    "osm_type": "W",
+    "osm_value": "train_station"
+  },
+  {
+    "name": "Alandur Metro Station",
+    "lat": 13.0040443,
+    "lon": 80.2014912,
+    "osm_type": "W",
+    "osm_value": "train_station"
+  },
+  {
+    "name": "Nanganallur Metro Station",
+    "lat": 12.9992711,
+    "lon": 80.1934383,
+    "osm_type": "N",
+    "osm_value": "bus_stop"
+  },
+  {
+    "name": "St. Thomas Mount Metro + MRTS station",
+    "lat": 12.995084,
+    "lon": 80.1983527,
+    "osm_type": "W",
+    "osm_value": "train_station"
+  },
+  {
+    "name": "NLC India Airport Metro Station",
+    "lat": 12.9810915,
+    "lon": 80.1640748,
+    "osm_type": "W",
+    "osm_value": "train_station"
+  },
+  {
+    "name": "Chennai Metro Water Distribution Station",
+    "lat": 12.9409165,
+    "lon": 80.2053522,
+    "osm_type": "N",
+    "osm_value": "water_utility"
+  },
+  {
+    "name": "Chennai Metro Line 2",
+    "lat": 12.9974869,
+    "lon": 80.2005025,
+    "osm_type": "W",
+    "osm_value": "subway"
+  },
+  {
+    "name": "Chennai Metro Line 2",
+    "lat": 12.997447,
+    "lon": 80.2005475,
+    "osm_type": "W",
+    "osm_value": "subway"
+  },
+  {
+    "name": "Railway Station Parking",
+    "lat": 13.0346454,
+    "lon": 80.2670998,
+    "osm_type": "W",
+    "osm_value": "service"
+  },
+  {
+    "name": "Railway Station Road",
+    "lat": 13.0983192,
+    "lon": 80.1810968,
+    "osm_type": "W",
+    "osm_value": "tertiary"
+  },
+  {
+    "name": "Railway Station Road",
+    "lat": 13.1120638,
+    "lon": 80.1662164,
+    "osm_type": "W",
+    "osm_value": "residential"
+  },
+  {
+    "name": "Railway Station Rd",
+    "lat": 13.2175267,
+    "lon": 80.3215089,
+    "osm_type": "W",
+    "osm_value": "residential"
+  },
+  {
+    "name": "Railway Station Road",
+    "lat": 13.1148744,
+    "lon": 79.9116495,
+    "osm_type": "W",
+    "osm_value": "secondary"
+  },
+  {
+    "name": "Perambur Loco Works Railway Station",
+    "lat": 13.1082433,
+    "lon": 80.2257161,
+    "osm_type": "W",
+    "osm_value": "railway"
+  },
+  {
+    "name": "Perambur Railway Station",
+    "lat": 13.1082594,
+    "lon": 80.2515158,
+    "osm_type": "W",
+    "osm_value": "railway"
+  },
+  {
+    "name": "Kasturibai Nagar MRTS",
+    "lat": 13.0054822,
+    "lon": 80.2478002,
+    "osm_type": "W",
+    "osm_value": "train_station"
+  },
+  {
+    "name": "Egmore railway station overbridge",
+    "lat": 13.0788903,
+    "lon": 80.2622717,
+    "osm_type": "W",
+    "osm_value": "footway"
+  },
+  {
+    "name": "Beach Railway Station Pedestrians Subway",
+    "lat": 13.0939273,
+    "lon": 80.2920485,
+    "osm_type": "W",
+    "osm_value": "footway"
+  },
+  {
+    "name": "Beach Railway Station Pedestrians Subway",
+    "lat": 13.0939351,
+    "lon": 80.2922904,
+    "osm_type": "W",
+    "osm_value": "steps"
+  },
+  {
+    "name": "Chennai Central Railway Station",
+    "lat": 13.0825901,
+    "lon": 80.2763077,
+    "osm_type": "N",
+    "osm_value": "bus_stop"
+  },
+  {
+    "name": "Egmore Railway Station",
+    "lat": 13.0794001,
+    "lon": 80.2627701,
+    "osm_type": "W",
+    "osm_value": "bus_station"
+  },
+  {
+    "name": "Railway Stations",
+    "lat": 13.1213993,
+    "lon": 80.045552,
+    "osm_type": "W",
+    "osm_value": "platform"
+  },
+  {
+    "name": "baby nagar to perungudi railway station road",
+    "lat": 12.980534,
+    "lon": 80.2295856,
+    "osm_type": "W",
+    "osm_value": "residential"
+  },
+  {
+    "name": "Sheshadri Puram 1st Main Road;baby nagar to perungudi railway station road",
+    "lat": 12.9800744,
+    "lon": 80.2298248,
+    "osm_type": "W",
+    "osm_value": "residential"
+  },
+  {
+    "name": "Perungudi MRTS Railway Station Road",
+    "lat": 12.9764243,
+    "lon": 80.2320045,
+    "osm_type": "W",
+    "osm_value": "residential"
+  },
+  {
+    "name": "Perambur Railway Station",
+    "lat": 13.1080594,
+    "lon": 80.2445619,
+    "osm_type": "N",
+    "osm_value": "bus_stop"
+  },
+  {
+    "name": "Perambur Railway Station Bus Stand",
+    "lat": 13.108164,
+    "lon": 80.2444885,
+    "osm_type": "N",
+    "osm_value": "bus_stop"
+  },
+  {
+    "name": "Light House railway station",
+    "lat": 13.0452165,
+    "lon": 80.2768101,
+    "osm_type": "W",
+    "osm_value": "train_station"
+  },
+  {
+    "name": "60 Feet Road Annanur Railway Station Road",
+    "lat": 13.1217195,
+    "lon": 80.1245049,
+    "osm_type": "W",
+    "osm_value": "tertiary"
+  },
+  {
+    "name": "Vallur - Athipattu Railway Station Road",
+    "lat": 13.2547945,
+    "lon": 80.284838,
+    "osm_type": "W",
+    "osm_value": "tertiary"
+  },
+  {
+    "name": "Athipattu Railway Station Road",
+    "lat": 13.2577481,
+    "lon": 80.277949,
+    "osm_type": "W",
+    "osm_value": "tertiary"
+  },
+  {
+    "name": "Vallur - Athipattu Railway Station Road",
+    "lat": 13.2588166,
+    "lon": 80.2899686,
+    "osm_type": "W",
+    "osm_value": "residential"
+  },
+  {
+    "name": "Guindy Railway Station",
+    "lat": 13.0080474,
+    "lon": 80.2131366,
+    "osm_type": "N",
+    "osm_value": "bus_stop"
+  },
+  {
+    "name": "Tambaram Railway Station West Entrance",
+    "lat": 12.9254812,
+    "lon": 80.1172526,
+    "osm_type": "W",
+    "osm_value": "service"
+  },
+  {
+    "name": "Tambaram Railway Station West Entrance",
+    "lat": 12.9251092,
+    "lon": 80.1164784,
+    "osm_type": "W",
+    "osm_value": "service"
+  },
+  {
+    "name": "Ambattur Railway Station building",
+    "lat": 13.1139538,
+    "lon": 80.1532359,
+    "osm_type": "W",
+    "osm_value": "train_station"
+  },
+  {
+    "name": "Velachery Railway Station",
+    "lat": 12.9712086,
+    "lon": 80.2192719,
+    "osm_type": "N",
+    "osm_value": "bus_stop"
+  },
+  {
+    "name": "Puzhuthivakkam Railway Station (Temporary)",
+    "lat": 12.9781744,
+    "lon": 80.2041858,
+    "osm_type": "N",
+    "osm_value": "bus_stop"
+  },
+  {
+    "name": "Velachery Railway Station",
+    "lat": 12.9673433,
+    "lon": 80.2195224,
+    "osm_type": "W",
+    "osm_value": "train_station"
+  },
+  {
+    "name": "Hindu college railway Station",
+    "lat": 13.1186469,
+    "lon": 80.0752177,
+    "osm_type": "W",
+    "osm_value": "platform"
+  },
+  {
+    "name": "Sanitorium Railway Station Bike stand",
+    "lat": 12.9366625,
+    "lon": 80.1312264,
+    "osm_type": "N",
+    "osm_value": "motorcycle_parking"
+  },
+  {
+    "name": "Tambaram Railway Station",
+    "lat": 12.9293289,
+    "lon": 80.1206916,
+    "osm_type": "N",
+    "osm_value": "bus_stop"
+  },
+  {
+    "name": "Tambaram Railway Station",
+    "lat": 12.9254158,
+    "lon": 80.1169355,
+    "osm_type": "N",
+    "osm_value": "bus_stop"
+  },
+  {
+    "name": "Perungalathur railway station",
+    "lat": 12.9066371,
+    "lon": 80.0962763,
+    "osm_type": "N",
+    "osm_value": "bus_stop"
+  },
+  {
+    "name": "TICKET COUNTER,SEVVAPET ROAD RAILWAY STATION",
+    "lat": 13.1252651,
+    "lon": 79.9660531,
+    "osm_type": "W",
+    "osm_value": "service"
+  },
+  {
+    "name": "indra nagar railway station",
+    "lat": 12.9958603,
+    "lon": 80.2497179,
+    "osm_type": "W",
+    "osm_value": "train_station"
+  },
+  {
+    "name": "Thiruvanmyur railway police station",
+    "lat": 12.9898748,
+    "lon": 80.2512805,
+    "osm_type": "W",
+    "osm_value": "train_station"
+  },
+  {
+    "name": "Railway Police",
+    "lat": 13.0341367,
+    "lon": 80.2664405,
+    "osm_type": "N",
+    "osm_value": "police"
+  },
+  {
+    "name": "Station View Apartments",
+    "lat": 13.0503946,
+    "lon": 80.2299036,
+    "osm_type": "W",
+    "osm_value": "residential"
+  },
+  {
+    "name": "Railway Ticket Issuing Shop",
+    "lat": 12.9529598,
+    "lon": 80.1424696,
+    "osm_type": "W",
+    "osm_value": "kiosk"
+  },
+  {
+    "name": "Taramani MRTS Station Road",
+    "lat": 12.9783522,
+    "lon": 80.2421517,
+    "osm_type": "W",
+    "osm_value": "tertiary"
+  },
+  {
+    "name": "Puzhuthivakkam MRTS Station",
+    "lat": 12.9770691,
+    "lon": 80.2055729,
+    "osm_type": "W",
+    "osm_value": "train_station"
+  },
+  {
+    "name": "Taramani Train Station",
+    "lat": 12.9786224,
+    "lon": 80.2409031,
+    "osm_type": "W",
+    "osm_value": "train_station"
+  },
+  {
+    "name": "Train TIckets",
+    "lat": 13.1139422,
+    "lon": 80.1534989,
+    "osm_type": "W",
+    "osm_value": "ticket"
+  }
+]

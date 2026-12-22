@@ -1,0 +1,29 @@
+[
+  {
+    "id": "DISR-01",
+    "mode": "train",
+    "corridor": "South Suburban Line (Chennai Beach - Tambaram - Chengalpattu)",
+    "impact": "Track maintenance line block between Guindy and Tambaram on Sunday 11:00 AM - 03:00 PM.",
+    "recommendation": "Use MTC Deluxe buses 18A, 21G or Metro from Guindy to Airport + share auto.",
+    "source": "sample",
+    "verified": false
+  },
+  {
+    "id": "DISR-02",
+    "mode": "ordinary",
+    "corridor": "T. Nagar - Panagal Park",
+    "impact": "Stormwater drain construction causes 10-15 minute traffic delays on Usman Road.",
+    "recommendation": "Use Suburban train via Mambalam Station to avoid road congestion.",
+    "source": "sample",
+    "verified": false
+  },
+  {
+    "id": "DISR-03",
+    "mode": "metro",
+    "corridor": "Blue Line",
+    "impact": "Normal operations. Scheduled peak headway 6 mins, non-peak 9 mins.",
+    "recommendation": "Interchange available at Alandur for Green Line (Central / Koyambedu).",
+    "source": "sample",
+    "verified": false
+  }
+]

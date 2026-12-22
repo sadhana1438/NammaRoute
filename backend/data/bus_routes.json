@@ -1,0 +1,863 @@
+{
+  "checked_routes": {
+    "5E": {
+      "route_num": "5E",
+      "source": "BESANT NAGAR",
+      "destinat": "VADAPALANI",
+      "points_count": 312,
+      "bbox": [
+        80.19281,
+        12.99573,
+        80.26781,
+        13.05001
+      ]
+    },
+    "19B": {
+      "route_num": "19B",
+      "source": "SAIDAPET",
+      "destinat": "KELAMBAKKAM",
+      "points_count": 460,
+      "bbox": [
+        80.21891,
+        12.78343,
+        80.25265,
+        13.02234
+      ]
+    },
+    "21G": {
+      "route_num": "21G",
+      "source": "KCBT - KILAMBAKKAM",
+      "destinat": "ISLAND GROUND",
+      "points_count": 578,
+      "bbox": [
+        80.07805,
+        12.8735,
+        80.29049,
+        13.08885
+      ]
+    },
+    "88K": {
+      "route_num": "88K",
+      "source": "ROYAPURAM B.S",
+      "destinat": "KUNDRATHUR B.T",
+      "points_count": 478,
+      "bbox": [
+        80.09641,
+        12.99718,
+        80.28489,
+        13.08703
+      ]
+    },
+    "119": {
+      "route_num": "119",
+      "source": "GUINDY TVK ESTATE",
+      "destinat": "SEMMANCHERI TNUHDB",
+      "points_count": 398,
+      "bbox": [
+        80.20256,
+        12.87423,
+        80.2526,
+        13.01375
+      ]
+    },
+    "570": {
+      "route_num": "570",
+      "source": "M.G.R.KOYAMBEDU",
+      "destinat": "KELAMBAKKAM",
+      "points_count": 611,
+      "bbox": [
+        80.20256,
+        12.78343,
+        80.2526,
+        13.06944
+      ]
+    }
+  },
+  "place_pair_candidate_bus_routes": {
+    "Central-Tidel Park": [
+      {
+        "route_num": "1C",
+        "source": "ENNORE",
+        "destinat": "THIRUVANMIYUR"
+      },
+      {
+        "route_num": "5C",
+        "source": "ROYAPURAM B.S",
+        "destinat": "TARAMANI"
+      },
+      {
+        "route_num": "221",
+        "source": "M.G.R.CENTRAL",
+        "destinat": "THIRUPORUR"
+      },
+      {
+        "route_num": "A1ET",
+        "source": "M.G.R.CENTRAL",
+        "destinat": "OKK.THORAIPAKM SEC.COLONY"
+      }
+    ],
+    "Chromepet-Tambaram": [
+      {
+        "route_num": "MAA1",
+        "source": "CHENNAI AIRPORT",
+        "destinat": "KCBT - KILAMBAKKAM"
+      },
+      {
+        "route_num": "18A",
+        "source": "KCBT - KILAMBAKKAM",
+        "destinat": "ROYAPURAM B.S"
+      },
+      {
+        "route_num": "18ACT",
+        "source": "ROYAPURAM B.S",
+        "destinat": "TAMBARAM WEST"
+      },
+      {
+        "route_num": "18M",
+        "source": "VADAPALANI B.T",
+        "destinat": "TAMBARAM"
+      },
+      {
+        "route_num": "18N",
+        "source": "GUDUVANCHERY",
+        "destinat": "NANGANALLUR"
+      },
+      {
+        "route_num": "18S",
+        "source": "N.G.O.COLONY",
+        "destinat": "KCBT - KILAMBAKKAM"
+      },
+      {
+        "route_num": "18X",
+        "source": "ROYAPURAM B.S",
+        "destinat": "OONAMANCHERI"
+      },
+      {
+        "route_num": "B18",
+        "source": "TONDIARPET",
+        "destinat": "KCBT - KILAMBAKKAM"
+      },
+      {
+        "route_num": "E18",
+        "source": "GUDUVANCHERY",
+        "destinat": "ROYAPURAM B.S"
+      },
+      {
+        "route_num": "G18",
+        "source": "THYAGARAYA NAGAR",
+        "destinat": "GUDUVANCHERY"
+      },
+      {
+        "route_num": "21G",
+        "source": "KCBT - KILAMBAKKAM",
+        "destinat": "ISLAND GROUND"
+      },
+      {
+        "route_num": "M52ET",
+        "source": "POZHICHALUR",
+        "destinat": "GUDUVANCHERY"
+      },
+      {
+        "route_num": "55H",
+        "source": "AIRPORT METRO",
+        "destinat": "KEERAPAKKAM TNUHDB"
+      },
+      {
+        "route_num": "66",
+        "source": "TAMBARAM WEST",
+        "destinat": "POONAMALLEE B.T"
+      },
+      {
+        "route_num": "66K",
+        "source": "KCBT - KILAMBAKKAM",
+        "destinat": "KUNDRATHUR B.T"
+      },
+      {
+        "route_num": "66M",
+        "source": "TAMBARAM WEST",
+        "destinat": "SOUTH MALAYAMBAKKAM"
+      },
+      {
+        "route_num": "66P",
+        "source": "KCBT - KILAMBAKKAM",
+        "destinat": "POONAMALLEE B.T"
+      },
+      {
+        "route_num": "66X",
+        "source": "GUDUVANCHERY",
+        "destinat": "POONAMALLEE B.T"
+      },
+      {
+        "route_num": "70",
+        "source": "TAMBARAM WEST",
+        "destinat": "AVADI B.T"
+      },
+      {
+        "route_num": "70C",
+        "source": "M.G.R.KOYAMBEDU",
+        "destinat": "KCBT - KILAMBAKKAM"
+      },
+      {
+        "route_num": "70E",
+        "source": "KCBT - KILAMBAKKAM",
+        "destinat": "M.K.B.NAGAR"
+      },
+      {
+        "route_num": "70F",
+        "source": "KCBT - KILAMBAKKAM",
+        "destinat": "MADHAVARAM B.T"
+      },
+      {
+        "route_num": "70G",
+        "source": "VADAPALANI",
+        "destinat": "GUDUVANCHERY"
+      },
+      {
+        "route_num": "70J",
+        "source": "J.J.NAGAR WEST",
+        "destinat": "TAMBARAM WEST"
+      },
+      {
+        "route_num": "70K",
+        "source": "KCBT - KILAMBAKKAM",
+        "destinat": "AVADI B.T"
+      },
+      {
+        "route_num": "70M",
+        "source": "M.G.R.KOYAMBEDU",
+        "destinat": "KCBT - KILAMBAKKAM"
+      },
+      {
+        "route_num": "70T",
+        "source": "KCBT - KILAMBAKKAM",
+        "destinat": "T.V.K.NAGAR"
+      },
+      {
+        "route_num": "70V",
+        "source": "M.G.R.KOYAMBEDU",
+        "destinat": "KCBT - KILAMBAKKAM"
+      },
+      {
+        "route_num": "91",
+        "source": "KCBT - KILAMBAKKAM",
+        "destinat": "THIRUVANMIYUR"
+      },
+      {
+        "route_num": "91R",
+        "source": "KCBT - KILAMBAKKAM",
+        "destinat": "VELACHERY B.T"
+      },
+      {
+        "route_num": "91V",
+        "source": "THIRUVANMIYUR",
+        "destinat": "GUDUVANCHERY"
+      },
+      {
+        "route_num": "S100",
+        "source": "AIRPORT METRO",
+        "destinat": "TAMBARAM EAST"
+      },
+      {
+        "route_num": "111",
+        "source": "TAMBARAM WEST",
+        "destinat": "THIRUVERKADU"
+      },
+      {
+        "route_num": "111ET",
+        "source": "KCBT - KILAMBAKKAM",
+        "destinat": "THIRUVERKADU"
+      },
+      {
+        "route_num": "166",
+        "source": "IYYAPPANTHANGAL",
+        "destinat": "TAMBARAM WEST"
+      },
+      {
+        "route_num": "166K",
+        "source": "KCBT - KILAMBAKKAM",
+        "destinat": "KOVUR"
+      },
+      {
+        "route_num": "170A",
+        "source": "MADHAVARAM B.T",
+        "destinat": "TAMBARAM WEST"
+      },
+      {
+        "route_num": "170T",
+        "source": "K.KANNADASAN NAGAR",
+        "destinat": "TAMBARAM WEST"
+      },
+      {
+        "route_num": "170TX",
+        "source": "KCBT - KILAMBAKKAM",
+        "destinat": "K.KANNADASAN NAGAR"
+      },
+      {
+        "route_num": "266",
+        "source": "TAMBARAM WEST",
+        "destinat": "AVADI B.T"
+      },
+      {
+        "route_num": "500P",
+        "source": "PALLAVARAM",
+        "destinat": "CHENGALPET"
+      },
+      {
+        "route_num": "500W",
+        "source": "SAIDAPET WEST",
+        "destinat": "CHENGALPET"
+      },
+      {
+        "route_num": "517K",
+        "source": "PALLAVARAM",
+        "destinat": "KOVALAM"
+      },
+      {
+        "route_num": "566",
+        "source": "KUNDRATHUR B.T",
+        "destinat": "THIRUPORUR"
+      },
+      {
+        "route_num": "566B",
+        "source": "PATTUR",
+        "destinat": "KOVALAM"
+      },
+      {
+        "route_num": "70CCT",
+        "source": "KCBT - KILAMBAKKAM",
+        "destinat": "RAMAPURAM"
+      },
+      {
+        "route_num": "71H",
+        "source": "ROYAPURAM B.S",
+        "destinat": "KAMARAJ NAGAR"
+      }
+    ],
+    "Guindy-Tidel Park": [
+      {
+        "route_num": "3",
+        "source": "THYAGARAYA NAGAR",
+        "destinat": "THIRUVANMIYUR"
+      },
+      {
+        "route_num": "M70",
+        "source": "M.G.R.KOYAMBEDU",
+        "destinat": "THIRUVANMIYUR"
+      },
+      {
+        "route_num": "S95CT",
+        "source": "VELACHERY B.T",
+        "destinat": "YMCA HR.SCHOOL"
+      }
+    ],
+    "Central-Guindy": [
+      {
+        "route_num": "9MET",
+        "source": "ROYAPURAM B.S",
+        "destinat": "A.G.S.OFFICER'S COLONY"
+      },
+      {
+        "route_num": "18A",
+        "source": "KCBT - KILAMBAKKAM",
+        "destinat": "ROYAPURAM B.S"
+      },
+      {
+        "route_num": "18D",
+        "source": "ROYAPURAM B.S",
+        "destinat": "KEELKATTALAI"
+      },
+      {
+        "route_num": "18E",
+        "source": "RAMAPURAM",
+        "destinat": "ROYAPURAM B.S"
+      },
+      {
+        "route_num": "18P",
+        "source": "PUZHUTHIVAKKAM",
+        "destinat": "ROYAPURAM B.S"
+      },
+      {
+        "route_num": "18R",
+        "source": "NANGANALLUR",
+        "destinat": "ROYAPURAM B.S"
+      },
+      {
+        "route_num": "18RX",
+        "source": "KEELKATTALAI",
+        "destinat": "ROYAPURAM B.S"
+      },
+      {
+        "route_num": "18X",
+        "source": "ROYAPURAM B.S",
+        "destinat": "OONAMANCHERI"
+      },
+      {
+        "route_num": "B18",
+        "source": "TONDIARPET",
+        "destinat": "KCBT - KILAMBAKKAM"
+      },
+      {
+        "route_num": "E18",
+        "source": "GUDUVANCHERY",
+        "destinat": "ROYAPURAM B.S"
+      },
+      {
+        "route_num": "52",
+        "source": "ROYAPURAM B.S",
+        "destinat": "POZHICHALUR"
+      },
+      {
+        "route_num": "52B",
+        "source": "ROYAPURAM B.S",
+        "destinat": "HASTHINAPURAM"
+      },
+      {
+        "route_num": "52G",
+        "source": "ROYAPURAM B.S",
+        "destinat": "COWL BAZAAR"
+      },
+      {
+        "route_num": "52K",
+        "source": "ROYAPURAM B.S",
+        "destinat": "NANGANALLUR"
+      },
+      {
+        "route_num": "54",
+        "source": "ROYAPURAM B.S",
+        "destinat": "POONAMALLEE B.T"
+      },
+      {
+        "route_num": "54G",
+        "source": "KUTHAMBAKKAM",
+        "destinat": "ROYAPURAM B.S"
+      },
+      {
+        "route_num": "54L",
+        "source": "ROYAPURAM B.S",
+        "destinat": "VELLAVEDU"
+      },
+      {
+        "route_num": "60",
+        "source": "ROYAPURAM B.S",
+        "destinat": "ANAKAPUTHUR"
+      },
+      {
+        "route_num": "60A",
+        "source": "ROYAPURAM B.S",
+        "destinat": "KUNDRATHUR B.T"
+      },
+      {
+        "route_num": "60D",
+        "source": "ROYAPURAM B.S",
+        "destinat": "PAMMAL KAMARAJAPURAM"
+      },
+      {
+        "route_num": "60H",
+        "source": "ROYAPURAM B.S",
+        "destinat": "SANKARA HEALTH CENTRE"
+      },
+      {
+        "route_num": "88C",
+        "source": "ROYAPURAM B.S",
+        "destinat": "THANDALAM VILLAGE"
+      },
+      {
+        "route_num": "88K",
+        "source": "ROYAPURAM B.S",
+        "destinat": "KUNDRATHUR B.T"
+      },
+      {
+        "route_num": "88KET",
+        "source": "ROYAPURAM B.S",
+        "destinat": "NALLUR"
+      },
+      {
+        "route_num": "155A",
+        "source": "ROYAPURAM B.S",
+        "destinat": "PAZHANTHANDALAM"
+      },
+      {
+        "route_num": "188C",
+        "source": "ROYAPURAM B.S",
+        "destinat": "KUNDRATHUR B.T"
+      },
+      {
+        "route_num": "188ET",
+        "source": "ROYAPURAM B.S",
+        "destinat": "KUNDRATHUR B.T"
+      },
+      {
+        "route_num": "A51",
+        "source": "ROYAPURAM B.S",
+        "destinat": "TAMBARAM WEST"
+      },
+      {
+        "route_num": "D51ET",
+        "source": "ROYAPURAM B.S",
+        "destinat": "CHITHALAPAKKAM TNHB"
+      },
+      {
+        "route_num": "E51",
+        "source": "ROYAPURAM B.S",
+        "destinat": "OTTIYAMPAKKAM"
+      }
+    ],
+    "Central-T. Nagar": [
+      {
+        "route_num": "10A",
+        "source": "THANGAL TOLLGATE",
+        "destinat": "SAIDAPET WEST"
+      },
+      {
+        "route_num": "11G",
+        "source": "ROYAPURAM B.S",
+        "destinat": "K.K.NAGAR"
+      },
+      {
+        "route_num": "11M",
+        "source": "ROYAPURAM B.S",
+        "destinat": "IYYAPPANTHANGAL"
+      },
+      {
+        "route_num": "10E",
+        "source": "ROYAPURAM B.S",
+        "destinat": "EKKATTUTHANGAL"
+      },
+      {
+        "route_num": "11",
+        "source": "ROYAPURAM B.S",
+        "destinat": "THYAGARAYA NAGAR"
+      }
+    ],
+    "Guindy-Tambaram": [
+      {
+        "route_num": "18A",
+        "source": "KCBT - KILAMBAKKAM",
+        "destinat": "ROYAPURAM B.S"
+      },
+      {
+        "route_num": "18ACT",
+        "source": "ROYAPURAM B.S",
+        "destinat": "TAMBARAM WEST"
+      },
+      {
+        "route_num": "18X",
+        "source": "ROYAPURAM B.S",
+        "destinat": "OONAMANCHERI"
+      },
+      {
+        "route_num": "B18",
+        "source": "TONDIARPET",
+        "destinat": "KCBT - KILAMBAKKAM"
+      },
+      {
+        "route_num": "E18",
+        "source": "GUDUVANCHERY",
+        "destinat": "ROYAPURAM B.S"
+      },
+      {
+        "route_num": "G18",
+        "source": "THYAGARAYA NAGAR",
+        "destinat": "GUDUVANCHERY"
+      },
+      {
+        "route_num": "21G",
+        "source": "KCBT - KILAMBAKKAM",
+        "destinat": "ISLAND GROUND"
+      },
+      {
+        "route_num": "51A",
+        "source": "THYAGARAYA NAGAR",
+        "destinat": "TAMBARAM EAST"
+      },
+      {
+        "route_num": "51AX",
+        "source": "THYAGARAYA NAGAR",
+        "destinat": "KCBT - KILAMBAKKAM"
+      },
+      {
+        "route_num": "V51",
+        "source": "THYAGARAYA NAGAR",
+        "destinat": "KCBT - KILAMBAKKAM"
+      },
+      {
+        "route_num": "500W",
+        "source": "SAIDAPET WEST",
+        "destinat": "CHENGALPET"
+      },
+      {
+        "route_num": "A51",
+        "source": "ROYAPURAM B.S",
+        "destinat": "TAMBARAM WEST"
+      }
+    ],
+    "Chromepet-Guindy": [
+      {
+        "route_num": "18A",
+        "source": "KCBT - KILAMBAKKAM",
+        "destinat": "ROYAPURAM B.S"
+      },
+      {
+        "route_num": "18ACT",
+        "source": "ROYAPURAM B.S",
+        "destinat": "TAMBARAM WEST"
+      },
+      {
+        "route_num": "18X",
+        "source": "ROYAPURAM B.S",
+        "destinat": "OONAMANCHERI"
+      },
+      {
+        "route_num": "B18",
+        "source": "TONDIARPET",
+        "destinat": "KCBT - KILAMBAKKAM"
+      },
+      {
+        "route_num": "E18",
+        "source": "GUDUVANCHERY",
+        "destinat": "ROYAPURAM B.S"
+      },
+      {
+        "route_num": "G18",
+        "source": "THYAGARAYA NAGAR",
+        "destinat": "GUDUVANCHERY"
+      },
+      {
+        "route_num": "21G",
+        "source": "KCBT - KILAMBAKKAM",
+        "destinat": "ISLAND GROUND"
+      },
+      {
+        "route_num": "52B",
+        "source": "ROYAPURAM B.S",
+        "destinat": "HASTHINAPURAM"
+      },
+      {
+        "route_num": "52C",
+        "source": "HASTHINAPURAM",
+        "destinat": "THYAGARAYA NAGAR"
+      },
+      {
+        "route_num": "500W",
+        "source": "SAIDAPET WEST",
+        "destinat": "CHENGALPET"
+      }
+    ],
+    "Central-Tambaram": [
+      {
+        "route_num": "18A",
+        "source": "KCBT - KILAMBAKKAM",
+        "destinat": "ROYAPURAM B.S"
+      },
+      {
+        "route_num": "18X",
+        "source": "ROYAPURAM B.S",
+        "destinat": "OONAMANCHERI"
+      },
+      {
+        "route_num": "B18",
+        "source": "TONDIARPET",
+        "destinat": "KCBT - KILAMBAKKAM"
+      },
+      {
+        "route_num": "E18",
+        "source": "GUDUVANCHERY",
+        "destinat": "ROYAPURAM B.S"
+      },
+      {
+        "route_num": "51D",
+        "source": "ROYAPURAM B.S",
+        "destinat": "TAMBARAM WEST"
+      },
+      {
+        "route_num": "A51",
+        "source": "ROYAPURAM B.S",
+        "destinat": "TAMBARAM WEST"
+      }
+    ],
+    "Central-Chromepet": [
+      {
+        "route_num": "18A",
+        "source": "KCBT - KILAMBAKKAM",
+        "destinat": "ROYAPURAM B.S"
+      },
+      {
+        "route_num": "18X",
+        "source": "ROYAPURAM B.S",
+        "destinat": "OONAMANCHERI"
+      },
+      {
+        "route_num": "B18",
+        "source": "TONDIARPET",
+        "destinat": "KCBT - KILAMBAKKAM"
+      },
+      {
+        "route_num": "E18",
+        "source": "GUDUVANCHERY",
+        "destinat": "ROYAPURAM B.S"
+      },
+      {
+        "route_num": "52B",
+        "source": "ROYAPURAM B.S",
+        "destinat": "HASTHINAPURAM"
+      }
+    ],
+    "Avadi-Guindy": [
+      {
+        "route_num": "65A",
+        "source": "THYAGARAYA NAGAR",
+        "destinat": "MUTHAPUDUPET"
+      },
+      {
+        "route_num": "F70",
+        "source": "GUINDY TVK ESTATE",
+        "destinat": "PATTABIRAM"
+      }
+    ],
+    "Avadi-Tambaram": [
+      {
+        "route_num": "70",
+        "source": "TAMBARAM WEST",
+        "destinat": "AVADI B.T"
+      },
+      {
+        "route_num": "70K",
+        "source": "KCBT - KILAMBAKKAM",
+        "destinat": "AVADI B.T"
+      },
+      {
+        "route_num": "202",
+        "source": "TAMBARAM SANATORIUM",
+        "destinat": "AVADI B.T"
+      },
+      {
+        "route_num": "202A",
+        "source": "TAMBARAM SANATORIUM",
+        "destinat": "AVADI B.T"
+      },
+      {
+        "route_num": "266",
+        "source": "TAMBARAM WEST",
+        "destinat": "AVADI B.T"
+      }
+    ],
+    "Avadi-Chromepet": [
+      {
+        "route_num": "70",
+        "source": "TAMBARAM WEST",
+        "destinat": "AVADI B.T"
+      },
+      {
+        "route_num": "70K",
+        "source": "KCBT - KILAMBAKKAM",
+        "destinat": "AVADI B.T"
+      },
+      {
+        "route_num": "266",
+        "source": "TAMBARAM WEST",
+        "destinat": "AVADI B.T"
+      }
+    ],
+    "Avadi-Central": [
+      {
+        "route_num": "71E",
+        "source": "ROYAPURAM B.S",
+        "destinat": "THIRUNINDRAVOOR"
+      },
+      {
+        "route_num": "71H",
+        "source": "ROYAPURAM B.S",
+        "destinat": "KAMARAJ NAGAR"
+      },
+      {
+        "route_num": "71V",
+        "source": "ROYAPURAM B.S",
+        "destinat": "VEPPAMPATTU E.WARAN NAGAR"
+      },
+      {
+        "route_num": "120",
+        "source": "ROYAPURAM B.S",
+        "destinat": "AVADI B.T"
+      },
+      {
+        "route_num": "120E",
+        "source": "ROYAPURAM B.S",
+        "destinat": "KILKONDAIYUR"
+      },
+      {
+        "route_num": "120K",
+        "source": "ROYAPURAM B.S",
+        "destinat": "KADHAVOOR"
+      },
+      {
+        "route_num": "120KET",
+        "source": "ROYAPURAM B.S",
+        "destinat": "KILKONDAIYUR"
+      },
+      {
+        "route_num": "150",
+        "source": "ROYAPURAM B.S",
+        "destinat": "AVADI B.T"
+      }
+    ],
+    "Tambaram-Tidel Park": [
+      {
+        "route_num": "91",
+        "source": "KCBT - KILAMBAKKAM",
+        "destinat": "THIRUVANMIYUR"
+      },
+      {
+        "route_num": "91V",
+        "source": "THIRUVANMIYUR",
+        "destinat": "GUDUVANCHERY"
+      },
+      {
+        "route_num": "95X",
+        "source": "KCBT - KILAMBAKKAM",
+        "destinat": "THIRUVANMIYUR"
+      },
+      {
+        "route_num": "95",
+        "source": "TAMBARAM EAST",
+        "destinat": "THIRUVANMIYUR"
+      },
+      {
+        "route_num": "96",
+        "source": "ADYAR B.T",
+        "destinat": "TAMBARAM WEST"
+      }
+    ],
+    "Chromepet-Tidel Park": [
+      {
+        "route_num": "91",
+        "source": "KCBT - KILAMBAKKAM",
+        "destinat": "THIRUVANMIYUR"
+      },
+      {
+        "route_num": "91A",
+        "source": "HASTHINAPURAM",
+        "destinat": "THIRUVANMIYUR"
+      },
+      {
+        "route_num": "91V",
+        "source": "THIRUVANMIYUR",
+        "destinat": "GUDUVANCHERY"
+      }
+    ],
+    "Avadi-T. Nagar": [
+      {
+        "route_num": "A47",
+        "source": "AVADI B.T",
+        "destinat": "THIRUVANMIYUR"
+      }
+    ],
+    "Guindy-T. Nagar": [
+      {
+        "route_num": "129C",
+        "source": "PERAMBUR B.T",
+        "destinat": "NANGANALLUR"
+      }
+    ]
+  },
+  "description": "Bus routes matched to place pairs purely by geometry (within 450 m of both places)."
+}

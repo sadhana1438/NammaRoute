@@ -1,0 +1,234 @@
+{
+  "guindy": [
+    {
+      "name": "Guindy",
+      "type": "landmark",
+      "lat": 13.0092,
+      "lng": 80.2108,
+      "source": "local_landmark"
+    },
+    {
+      "name": "Guindy Metro",
+      "type": "metroStation",
+      "lat": 13.009396,
+      "lng": 80.213332,
+      "source": "stations.json"
+    },
+    {
+      "name": "Guindy Suburban Station",
+      "type": "suburbanStation",
+      "lat": 13.008507,
+      "lng": 80.213376,
+      "source": "stations.json"
+    },
+    {
+      "name": "GUINDY B.T",
+      "type": "busStop",
+      "lat": 13.00921,
+      "lng": 80.210811,
+      "source": "stops.json"
+    },
+    {
+      "name": "GUINDY CIPET",
+      "type": "busStop",
+      "lat": 13.014974,
+      "lng": 80.204543,
+      "source": "stops.json"
+    },
+    {
+      "name": "GUINDY ESTATE BSNL OFFICE",
+      "type": "busStop",
+      "lat": 13.01304,
+      "lng": 80.20918,
+      "source": "stops.json"
+    },
+    {
+      "name": "GUINDY HALDA",
+      "type": "busStop",
+      "lat": 13.010619,
+      "lng": 80.222723,
+      "source": "stops.json"
+    },
+    {
+      "name": "GUINDY LABOUR COLONY",
+      "type": "busStop",
+      "lat": 13.014906,
+      "lng": 80.2149,
+      "source": "stops.json"
+    }
+  ],
+  "guindy labour colony": [
+    {
+      "name": "GUINDY LABOUR COLONY",
+      "type": "busStop",
+      "lat": 13.014906,
+      "lng": 80.2149,
+      "source": "stops.json"
+    },
+    {
+      "name": "GUINDY B.T",
+      "type": "busStop",
+      "lat": 13.00921,
+      "lng": 80.210811,
+      "source": "stops.json"
+    },
+    {
+      "name": "GUINDY CIPET",
+      "type": "busStop",
+      "lat": 13.014974,
+      "lng": 80.204543,
+      "source": "stops.json"
+    },
+    {
+      "name": "GUINDY HALDA",
+      "type": "busStop",
+      "lat": 13.010619,
+      "lng": 80.222723,
+      "source": "stops.json"
+    },
+    {
+      "name": "IIT MADRAS OR GUINDY NATIONAL PARK",
+      "type": "busStop",
+      "lat": 13.006852,
+      "lng": 80.23964,
+      "source": "stops.json"
+    },
+    {
+      "name": "KAMBAR COLONY",
+      "type": "busStop",
+      "lat": 13.094734,
+      "lng": 80.201326,
+      "source": "stops.json"
+    },
+    {
+      "name": "MADHAVARAM MILK COLONY KRISHNA NAGAR",
+      "type": "busStop",
+      "lat": 13.152771,
+      "lng": 80.251954,
+      "source": "stops.json"
+    },
+    {
+      "name": "MADHAVARAM MILK COLONY MAIN GATE",
+      "type": "busStop",
+      "lat": 13.150809,
+      "lng": 80.242167,
+      "source": "stops.json"
+    }
+  ],
+  "chromepet": [
+    {
+      "name": "Chromepet",
+      "type": "landmark",
+      "lat": 12.9516,
+      "lng": 80.1406,
+      "source": "local_landmark"
+    },
+    {
+      "name": "Chromepet Suburban Station",
+      "type": "suburbanStation",
+      "lat": 12.951597,
+      "lng": 80.141321,
+      "source": "stations.json"
+    },
+    {
+      "name": "CHROMEPET AISHWARYA APARTMENT",
+      "type": "busStop",
+      "lat": 12.95505,
+      "lng": 80.13384,
+      "source": "stops.json"
+    },
+    {
+      "name": "CHROMEPET ESI",
+      "type": "busStop",
+      "lat": 12.95744,
+      "lng": 80.1439,
+      "source": "stops.json"
+    },
+    {
+      "name": "CHROMEPET I.O.B BANK",
+      "type": "busStop",
+      "lat": 12.95442,
+      "lng": 80.13548,
+      "source": "stops.json"
+    },
+    {
+      "name": "CHROMEPET JONES",
+      "type": "busStop",
+      "lat": 12.960464,
+      "lng": 80.132644,
+      "source": "stops.json"
+    },
+    {
+      "name": "CHROMEPET LAKSHMI NAGAR",
+      "type": "busStop",
+      "lat": 12.95641,
+      "lng": 80.13172,
+      "source": "stops.json"
+    },
+    {
+      "name": "CHROMEPET MIT GATE",
+      "type": "busStop",
+      "lat": 12.94717,
+      "lng": 80.13718,
+      "source": "stops.json"
+    }
+  ],
+  "tidel park": [
+    {
+      "name": "Tidel Park",
+      "type": "landmark",
+      "lat": 12.9883,
+      "lng": 80.2512,
+      "source": "local_landmark"
+    },
+    {
+      "name": "Kasturba Nagar / Tidel Park MRTS",
+      "type": "suburbanStation",
+      "lat": 12.988016,
+      "lng": 80.251576,
+      "source": "stations.json"
+    },
+    {
+      "name": "Neru Park Metro Station",
+      "type": "busStop",
+      "lat": 13.078878,
+      "lng": 80.250884,
+      "source": "stops.json"
+    },
+    {
+      "name": "Tidel Park, Adyar",
+      "type": "bus_stop",
+      "lat": 12.9911334,
+      "lng": 80.2506682,
+      "source": "photon_osm"
+    },
+    {
+      "name": "TIDEL Park Taramani, Adyar",
+      "type": "commercial",
+      "lat": 12.9894809,
+      "lng": 80.2493222,
+      "source": "photon_osm"
+    },
+    {
+      "name": "TIDEL Park driveway, Pattabiram",
+      "type": "service",
+      "lat": 13.1255929,
+      "lng": 80.0608604,
+      "source": "photon_osm"
+    },
+    {
+      "name": "TIDEL Park Pattabiram, Pattabiram, Chennai",
+      "type": "commercial",
+      "lat": 13.1247765,
+      "lng": 80.0609489,
+      "source": "photon_osm"
+    },
+    {
+      "name": "TIDEL Park building 1 - ELNET, Adyar",
+      "type": "office",
+      "lat": 12.9893807,
+      "lng": 80.2503328,
+      "source": "photon_osm"
+    }
+  ]
+}
